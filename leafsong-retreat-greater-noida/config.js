@@ -1,6 +1,6 @@
 
 // ===============================================================
-// 1. MASTER THEME COLORS (1 place se poore project ke colors change karein)
+// 1. MASTER THEME COLORS 
 // ===============================================================
 window.THEME_COLORS = {
   primary: "#1A1A1A",      // ⚫ Primary / Accent Charcoal (Matches Godrej Logo)
@@ -55,14 +55,14 @@ window.SHEET_WEBHOOK = "https://script.google.com/macros/s/AKfycbw2MGrCI0lVGZZD0
 window.PROPTIGER_URL = "https://www.proptiger.com/data/v1/entity/enquiry";
 
 // ===============================================================
-// 3. Domain & URLs (Change only DOMAIN_NAME - automatically applies everywhere)
+// 3. Domain & URLs 
 // ===============================================================
 window.DOMAIN_NAME = "http://herohomesectormu.co.in";
 window.SITE_URL = window.DOMAIN_NAME;
 window.BASE_URL = window.DOMAIN_NAME.replace(/\/+$/, "");
 
 // ===============================================================
-// 4. Project Images (1 place se sabhi images manage karein)
+// 4. Project Images 
 // ===============================================================
 window.LOGO_IMAGE = "images/logo/logo.webp";
 
