@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: http://herohomesectormu.co.in/sitemap.xml
+Sitemap: https://herohomesectormu.co.in/leafsong-retreat-greater-noida/sitemap.xml

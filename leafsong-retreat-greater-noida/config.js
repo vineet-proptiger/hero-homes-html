@@ -57,7 +57,7 @@ window.PROPTIGER_URL = "https://www.proptiger.com/data/v1/entity/enquiry";
 // ===============================================================
 // 3. Domain & URLs 
 // ===============================================================
-window.DOMAIN_NAME = "http://herohomesectormu.co.in";
+window.DOMAIN_NAME = "https://herohomesectormu.co.in/leafsong-retreat-greater-noida";
 window.SITE_URL = window.DOMAIN_NAME;
 window.BASE_URL = window.DOMAIN_NAME.replace(/\/+$/, "");
 
